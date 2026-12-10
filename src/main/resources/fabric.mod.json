@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "svcvoicemixer",
+  "version": "1.0.0",
+  "name": "SVC Voice Mixer",
+  "description": "Real-time voice sliders for Simple Voice Chat",
+  "authors": ["Custom"],
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.custom.voicemixer.VoiceMixerClient"],
+    "voicechat": ["com.custom.voicemixer.VoiceChatAddon"]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "1.21.11",
+    "fabric-api": "*",
+    "voicechat": "*"
+  }
+}
